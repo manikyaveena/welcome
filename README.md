@@ -4,7 +4,7 @@
 
 
 🌐 Socials:<br>
-<img width="1104" height="570" alt="image" src="https://github.com/user-attachments/assets/3da5686f-f99d-42ee-aa2f-7607891fdbb9" />
+<img width="100vw" height="100vh" alt="image" src="https://github.com/user-attachments/assets/3da5686f-f99d-42ee-aa2f-7607891fdbb9" />
 
 <a href="https://linkedin.com" target="_blank">
   <img src="https://shields.io" alt="LinkedIn">
