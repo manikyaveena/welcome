@@ -1,69 +1,18 @@
-<!-- Glowing Purple-Blue Wave Header -->
-<p align="center">
-  <img src="https://vercel.app•%20Code%20•%20Innovate&descAlignY=58&descSize=16" width="100%" />
-</p>
+# 💫 About Me:
+<div align="center"><br>  <img src="https://vercel.app" width="100%" /><br><br>  <p><strong>Python Full Stack Developer</strong></p><br><br>  <a href="mailto:manikyaveena7876@gmail.com"><br>    <img src="https://shields.io" alt="Gmail" /><br>  </a><br>  <a href="https://linkedin.com" target="_blank"><br>    <img src="https://shields.io" alt="LinkedIn" /><br>  </a><br>  <a href="https://github.com" target="_blank"><br>    <img src="https://shields.io" alt="GitHub" /><br>  </a><br></div><br><br>---<br><br>### 👩‍💻 About Me<br><br>I am an entry-level **Python Full Stack Developer** with hands-on project experience building database-driven web applications using Python, Django, Flask, HTML5, CSS3, JavaScript, and SQL. I enjoy developing responsive interfaces, RESTful APIs, and scalable backend systems—and I'm actively seeking an entry-level **Python Developer** or **Full Stack Developer** opportunity.<br><br>- 🎓 **B.Com (Computers)** — Government Degree College, Khairatabad (Osmania University, 2025)<br>- 💻 **6+ Full Stack Projects** Built & Deployed<br>- 🏆 **100%** Dedication to Clean Code & Continuous Learning<br>- 📍 Based in **Hyderabad, Telangana, India**<br><br>---<br><br>### 🛠️ Technical Skills<br><br>**Languages**  <br>![Python](https://shields.io)<br>![JavaScript](https://shields.io)<br>![SQL](https://shields.io)<br><br><br>**Frontend Development**  <br>![HTML5](https://shields.io)<br>![CSS3](https://shields.io)<br>![Bootstrap](https://shields.io)<br><br><br>**Tools & Core Concepts**  <br>![Git](https://shields.io)<br>![GitHub](https://shields.io)<br>![VS Code](https://shields.io)  <br>`Object-Oriented Programming (OOP)` • `CRUD Operations` • `User Authentication` • `RESTful API Development` • `Responsive Web Design`<br><br>---<br><br>### 🚀 Featured Projects<br><br>#### 1. 💊 MedSupply — Medical Supply & Inventory Management System<br>- Built a full stack web application to track medical inventory, medicine stock levels, and supplier orders.<br>- Implemented role-based authentication, low-stock alerts, and expiry date tracking to streamline healthcare supply workflows.<br>- Developed RESTful APIs and relational database schemas for seamless order processing and stock updates.<br>- **Tech Stack:** `Python`  `HTML` `CSS` `Bootstrap`<br><br>#### 2. 🚜 Agriculture Management & Farmer Marketplace Platform<br>- Developed a web application connecting farmers directly with buyers to list and sell agricultural produce transparently.<br>- Implemented product catalog management, seasonal crop listings, and order tracking.<br>- Built a responsive interface to simplify farm-to-market transactions and supply tracking.<br>Smart Farming — Crop Monitoring & Advisory System<br>- Built a data-driven web platform to help farmers monitor field conditions, track irrigation schedules, and manage crop yields.<br>- Integrated REST APIs to log soil/weather parameters and provide actionable crop care insights.<br>- Designed clean dashboards and structured backend storage for historical farm analytics.<br>- **Tech Stack:** `Python` `HTML` `CSS` `Bootstrap` `MySQL`<br><br><br><br>#### 3. 🍔 Online Food Ordering Application<br>- Built a web application allowing users to browse food items and place orders online.<br>- Implemented menu categories, shopping cart, and order management features.<br>- Developed backend **REST APIs** and database operations for customer and order data.<br>- **Tech Stack:** `Python` `HTML` `CSS` `JavaScript` `MySQL`<br><br><br>---<br><br>### 🤝 Soft Skills & Connect<br><br>**Strengths:** Communication • Problem Solving • Teamwork • Time Management • Adaptability • Attention to Detail<br><br>📫 Reach me at **[manikyaveena767@gmail.com](mailto:manikyaveena7876@gmail.com)**<br>
 
-<!-- Social Links -->
-<p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://github.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:manikyaveena@gmail.com">
-    <img src="https://shields.io" />
-  </a>
-</p>
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/manikya-veena-771b10426) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Manikya Veena) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manikyaveena767@gmail.com) 
+
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ManikyaVeena&theme=shades-of-purple&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ManikyaVeena&theme=shades-of-purple&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ManikyaVeena&theme=shades-of-purple&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=ManikyaVeena&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 👨‍💻 About Me
-
-I am a passionate **Python Full Stack Developer**, focused on creating scalable and user-friendly web applications. I love to learn new technologies, solve complex problems, and turn ideas into reality.
-
-- 🎓 **2+ Years** Learning & Building
-- 💻 **5+ Projects** Completed
-- 🏆 **100%** Dedication to Clean Code
-- 📍 Based in **Hyderabad, India**
-
----
-
-### 🛠️ My Skills
-
-<p align="center">
-  <img src="https://skillicons.dev" />
-</p>
-
----
-
-### 🚀 My Projects
-
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| **🍴 FoodApp Development** | A modern food ordering application with seamless user experience. | [View Code](#) • [Live Demo](#) |
-| **🏥 MedSupply** | A medicine supply management system for pharmacies and customers. | [View Code](#) • [Live Demo](#) |
-| **🌾 Agricultural & Smart Farming** | Smart farming solution for better crop yield and farm management. | [View Code](#) • [Live Demo](#) |
-
----
-
-### 🎓 Academic Journey & Certifications
-
-- **NextWave – Intensive Program** *(2026 – 2027)* — Python Full Stack Development Certification
-- **Khairtabad Government Degree College** — Higher Education
-- **Mehaboobia Girls Junior College** — Intermediate
-- **Udemy** — Web Development Certification
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://vercel.app" />
-</p>
-
-<p align="center">
-  <i>Code • Create • Inspire</i>
-</p>
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
