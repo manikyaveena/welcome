@@ -3,7 +3,7 @@
 
 
 
-🌐 Connect on: <a href="https://linkedin.com" target="_blank">
+
 
 
 <a href="https://linkedin.com" target="_blank">
